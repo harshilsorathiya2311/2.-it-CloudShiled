@@ -1,0 +1,1 @@
+.bat is a malicious extension 
